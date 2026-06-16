@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sony WH-1000XM6 | Silence, perfected.</title>
+  <meta name="description" content="Experience the flagship wireless noise cancelling Sony WH-1000XM6 headphones. Cinematic scrollytelling and precision engineering.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo">SONY</div>
+      <div class="preloader-spinner-container">
+        <div class="preloader-bar-bg">
+          <div id="preloader-progress-bar" class="preloader-bar-fill"></div>
+        </div>
+      </div>
+      <div id="preloader-percentage" class="preloader-number">0%</div>
+      <div id="preloader-status" class="preloader-status-text">Calibrating acoustic chambers...</div>
+    </div>
+  </div>
+
+  <!-- Apple-Style Translucent Navigation Bar -->
+  <nav id="navbar" class="navbar">
+    <div class="navbar-container">
+      <div class="navbar-left">
+        <a href="#" class="navbar-logo">Sony</a>
+        <span class="navbar-divider">|</span>
+        <a href="#" class="navbar-product">WH‑1000XM6</a>
+      </div>
+      
+      <div class="navbar-center">
+        <a href="#overview" class="nav-link active">Overview</a>
+        <a href="#technology" class="nav-link">Technology</a>
+        <a href="#noise-cancelling" class="nav-link">Noise Cancelling</a>
+        <a href="#specs" class="nav-link">Specs</a>
+        <a href="#buy" class="nav-link">Buy</a>
+      </div>
+      
+      <div class="navbar-right">
+        <a href="#buy" class="navbar-cta-btn">Experience WH‑1000XM6</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Scrollytelling Container -->
+  <main class="scrollytelling-container">
+    
+    <!-- Fixed Background Canvas Wrapper -->
+    <div class="canvas-wrapper">
+      <!-- Ambient Glow Behind Product -->
+      <div class="ambient-glow" id="ambient-glow"></div>
+      
+      <!-- HTML5 Canvas for Image Sequence -->
+      <canvas id="scroll-canvas"></canvas>
+      
+      <!-- Interactive Grid/Blueprint Overlay -->
+      <div class="tech-grid-overlay">
+        <div class="grid-line line-y-1"></div>
+        <div class="grid-line line-y-2"></div>
+        <div class="grid-line line-x-1"></div>
+        <div class="grid-line line-x-2"></div>
+        
+        <!-- Subtle coordinates and specs watermark -->
+        <span class="tech-watermark spec-top-left">MODEL: WH-1000XM6 / REF: NC-2026</span>
+        <span class="tech-watermark spec-bottom-left">FREQUENCY RESP: 4Hz - 45kHz</span>
+        <span class="tech-watermark spec-bottom-right">LATENCY: &lt;1.8ms (HD AUDIO)</span>
+      </div>
+    </div>
+
+    <!-- Scrolling Text Content Overlays -->
+    <div class="scroll-content">
+      
+      <!-- BEAT 1: HERO / INTRO (0% scroll) -->
+      <section class="story-section" id="overview">
+        <div class="content-wrapper centered">
+          <span class="tech-label glow-text">FLAGSHIP WIRELESS NOISE CANCELLING</span>
+          <h1 class="hero-title">Sony WH‑1000XM6</h1>
+          <p class="hero-subtitle">Silence, perfected.</p>
+          <p class="hero-support">Re‑engineered for a world that never stops.</p>
+          
+          <div class="scroll-cue">
+            <span class="scroll-cue-text">Scroll to disassemble</span>
+            <div class="scroll-cue-mouse">
+              <div class="scroll-cue-wheel"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BEAT 2: ENGINEERING REVEAL (25% scroll) -->
+      <section class="story-section" id="technology">
+        <div class="content-wrapper left-aligned">
+          <span class="tech-label">ACOUSTICS</span>
+          <h2 class="section-title">Precision-engineered<br>for silence.</h2>
+          <div class="details-card">
+            <div class="card-glow"></div>
+            <p class="section-body">
+              Custom drivers, sealed acoustic chambers, and optimized airflow deliver studio-grade clarity.
+            </p>
+            <p class="section-body mt-4">
+              Every component is tuned for balance, power, and comfort—hour after hour.
+            </p>
+          </div>
+          <div class="spec-list">
+            <div class="spec-item"><span class="spec-num">40mm</span><span class="spec-label">Dome Type Driver</span></div>
+            <div class="spec-item"><span class="spec-num">HD</span><span class="spec-label">Acoustic Seal</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BEAT 3: NOISE CANCELLING & MICROPHONES (50% scroll) -->
+      <section class="story-section" id="noise-cancelling">
+        <div class="content-wrapper right-aligned">
+          <span class="tech-label text-cyan">INTELLIGENCE</span>
+          <h2 class="section-title">Adaptive noise cancelling,<br>redefined.</h2>
+          <div class="details-card">
+            <div class="card-glow"></div>
+            <ul class="bullet-list">
+              <li>
+                <span class="bullet-icon">✦</span>
+                <strong>Multi-microphone array</strong> listens in every direction.
+              </li>
+              <li class="mt-3">
+                <span class="bullet-icon">✦</span>
+                <strong>Real-time noise analysis</strong> adapts instantly to your environment.
+              </li>
+              <li class="mt-3">
+                <span class="bullet-icon">✦</span>
+                Your music stays pure—planes, trains, and crowds <strong>fade away</strong>.
+              </li>
+            </ul>
+          </div>
+          <div class="spec-list justify-end">
+            <div class="spec-item align-end"><span class="spec-num">V3</span><span class="spec-label">NC Processor</span></div>
+            <div class="spec-item align-end"><span class="spec-num">12</span><span class="spec-label">Active Mics</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BEAT 4: SOUND & UPSCALING (75% scroll) -->
+      <section class="story-section" id="sound">
+        <div class="content-wrapper left-aligned">
+          <span class="tech-label">HI-RES AUDIO</span>
+          <h2 class="section-title">Immersive,<br>lifelike sound.</h2>
+          <div class="details-card">
+            <div class="card-glow"></div>
+            <p class="section-body">
+              High-performance drivers unlock detail, depth, and texture in every track.
+            </p>
+            <p class="section-body mt-4">
+              AI-enhanced upscaling restores clarity to compressed audio files, making every note feel alive and spacious.
+            </p>
+          </div>
+          <div class="spec-list">
+            <div class="spec-item"><span class="spec-num">LDAC</span><span class="spec-label">Hi-Res Wireless</span></div>
+            <div class="spec-item"><span class="spec-num">DSEE</span><span class="spec-label">Extreme AI</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BEAT 5: REASSEMBLY & CTA (100% scroll) -->
+      <section class="story-section" id="buy">
+        <div class="content-wrapper centered">
+          <span class="tech-label glow-text">THE NEW STANDARD</span>
+          <h2 class="cta-title">Hear everything.<br>Feel nothing else.</h2>
+          <p class="cta-subtitle">WH‑1000XM6. Designed for focus, crafted for comfort.</p>
+          
+          <div class="cta-group">
+            <a href="#pre-order" class="primary-cta">Pre-order Now</a>
+            <a href="#specs" class="secondary-cta">See full specs</a>
+          </div>
+          
+          <span class="micro-copy">Engineered for airports, offices, and everything in between.</span>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
